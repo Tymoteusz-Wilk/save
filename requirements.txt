@@ -1,0 +1,16 @@
+google-genai
+decord
+numpy
+Pillow
+tqdm
+scenedetect
+opencv-python
+torch
+open-clip-torch
+transformers
+psutil
+scikit-learn
+nano-vectordb
+pydantic>=2
+yt-dlp
+openai-whisper

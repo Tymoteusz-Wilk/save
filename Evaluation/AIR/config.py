@@ -1,0 +1,3 @@
+MODEL_NAME = "gemini-3-flash-preview"
+
+MAX_VALIDATION_ATTEMPTS_ANALYSIS = 3
