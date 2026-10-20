@@ -2,6 +2,8 @@
 
 This is the official repository from the paper "SAVE: Less is More in Agentic Video Reasoning" (INSERT ARXIV LINK HERE). 
 
+**Project page:** [Key findings, results, and interactive walkthroughs →](https://tymoteusz-wilk.github.io/save-project-page/)
+
 The repository includes the code for SAVE and its ablations in [`Evaluation/SAVE/`](Evaluation/SAVE/), all baseline reimplementations used in the paper in [`Evaluation/`](Evaluation/), and the synthetic periodic-video dataset generator in [`SyntheticDataGeneration/video_data_generation.py`](SyntheticDataGeneration/video_data_generation.py).
 
 Run commands from the repository root. Install the Python dependencies:
