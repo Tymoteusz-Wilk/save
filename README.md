@@ -1,8 +1,11 @@
 # SAVE: Less is More in Agentic Video Reasoning
 
-This is the official repository from the paper "SAVE: Less is More in Agentic Video Reasoning" (INSERT ARXIV LINK HERE). 
+[![arXiv](https://img.shields.io/badge/arXiv-Coming%20Soon-B31B1B?logo=arxiv&logoColor=white&style=for-the-badge)](https://arxiv.org/abs/XXXX.XXXXX)
+[![Project page](https://img.shields.io/badge/Project-Page-245A9B?logo=githubpages&logoColor=white&style=for-the-badge)](https://tymoteusz-wilk.github.io/save-project-page/)
 
-**Project page:** [Key findings, results, and interactive walkthroughs →](https://tymoteusz-wilk.github.io/save-project-page/)
+<!-- Replace the placeholder arXiv URL above when the paper is available. -->
+
+This is the official repository for the paper **SAVE: Less is More in Agentic Video Reasoning**.
 
 The repository includes the code for SAVE and its ablations in [`Evaluation/SAVE/`](Evaluation/SAVE/), all baseline reimplementations used in the paper in [`Evaluation/`](Evaluation/), and the synthetic periodic-video dataset generator in [`SyntheticDataGeneration/video_data_generation.py`](SyntheticDataGeneration/video_data_generation.py).
 
