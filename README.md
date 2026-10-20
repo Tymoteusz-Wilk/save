@@ -1,7 +1,6 @@
 # SAVE: Less is More in Agentic Video Reasoning
 
-[![arXiv](https://img.shields.io/badge/arXiv-Coming%20Soon-B31B1B?logo=arxiv&logoColor=white&style=for-the-badge)](https://arxiv.org/abs/XXXX.XXXXX)
-[![Project page](https://img.shields.io/badge/Project-Page-245A9B?logo=githubpages&logoColor=white&style=for-the-badge)](https://tymoteusz-wilk.github.io/save-project-page/)
+[![arXiv (coming soon)](assets/badges/arxiv.svg)](https://arxiv.org/abs/XXXX.XXXXX) [![Project page](assets/badges/project-page.svg)](https://tymoteusz-wilk.github.io/save-project-page/)
 
 <!-- Replace the placeholder arXiv URL above when the paper is available. -->
 
