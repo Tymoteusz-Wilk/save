@@ -1,8 +1,6 @@
 # SAVE: Less is More in Agentic Video Reasoning
 
-[![arXiv (coming soon)](assets/badges/arxiv.svg)](https://arxiv.org/abs/XXXX.XXXXX) [![Project page](assets/badges/project-page.svg)](https://tymoteusz-wilk.github.io/save-project-page/)
-
-<!-- Replace the placeholder arXiv URL above when the paper is available. -->
+[![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2611.15079v1) [![Project page](assets/badges/project-page.svg)](https://tymoteusz-wilk.github.io/save-project-page/)
 
 This is the official repository for the paper **SAVE: Less is More in Agentic Video Reasoning**.
 
